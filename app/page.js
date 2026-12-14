@@ -15,8 +15,7 @@ export default function Home() {
           className="animate-fadeUp mx-auto mt-6 max-w-3xl text-lg font-medium text-white/90 md:text-2xl"
           style={{ animationDelay: "150ms" }}
         >
-          A platform for students, creators and future leaders - through Education,
-          Digital Solutions and Technology Products.
+          Free study resources, expert mentorship and digital solutions - everything you need to learn new skills, build real projects and grow your future.
         </p>
 
         <div className="animate-fadeUp mt-10" style={{ animationDelay: "300ms" }}>
